@@ -32,3 +32,14 @@ Ghofrane MEDINI
 This project is a work in progress.
 
 Think before you click. Stay safe with ClickSafe TN! 🔐
+
+## 📸 Project Screenshots
+
+### Homepage
+![Homepage](screenshots/11.png)
+
+### AI Analysis
+![AI Analysis](screenshots/12.png)
+
+### AI Cybersecurity Assistant
+![AI Assistant](screenshots/13.png)
